@@ -1,0 +1,29 @@
+[
+  {
+    "series": "GSE39088",
+    "platform": "GPL570",
+    "n_samples": 142,
+    "n_probes": 54675,
+    "n_sle": 78,
+    "n_hc": 64,
+    "n_unclassified": 0
+  },
+  {
+    "series": "GSE49454",
+    "platform": "GPL10558",
+    "n_samples": 177,
+    "n_probes": 47323,
+    "n_sle": 157,
+    "n_hc": 20,
+    "n_unclassified": 0
+  },
+  {
+    "series": "GSE65391",
+    "platform": "GPL10558",
+    "n_samples": 996,
+    "n_probes": 43799,
+    "n_sle": 924,
+    "n_hc": 72,
+    "n_unclassified": 0
+  }
+]
