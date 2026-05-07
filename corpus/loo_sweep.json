@@ -1,0 +1,51 @@
+{
+  "baseline": [
+    "ALCAM",
+    "uVCAM-1",
+    "uMCP-1",
+    "uNGAL",
+    "uPF4"
+  ],
+  "drop_effect_size": [
+    "ALCAM",
+    "uMCP-1",
+    "uNGAL",
+    "uVCAM-1",
+    "uKIM-1"
+  ],
+  "drop_replication": [
+    "ALCAM",
+    "uVCAM-1",
+    "uMCP-1",
+    "uNGAL",
+    "uPF4"
+  ],
+  "drop_sample_accessibility": [
+    "ALCAM",
+    "SII",
+    "uVCAM-1",
+    "uMCP-1",
+    "uNGAL"
+  ],
+  "drop_lod_fit": [
+    "ALCAM",
+    "uVCAM-1",
+    "uMCP-1",
+    "uNGAL",
+    "uPF4"
+  ],
+  "drop_orthogonality": [
+    "ALCAM",
+    "uVCAM-1",
+    "uMCP-1",
+    "uNGAL",
+    "SII"
+  ],
+  "drop_actionability": [
+    "ALCAM",
+    "uVCAM-1",
+    "uMCP-1",
+    "uNGAL",
+    "SII"
+  ]
+}
