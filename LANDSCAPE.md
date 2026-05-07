@@ -64,27 +64,53 @@ disease-activity-informative and home-measurable).
   panels.
   https://pmc.ncbi.nlm.nih.gov/articles/PMC6801540/
 
-- **van den Hoogen et al., 2020 — "Galectin-9 as a biomarker for
-  disease activity in SLE"**, *PLOS ONE*. Galectin-9 as a serum
-  surrogate for the IFN signature, easier to measure than gene
-  expression — relevant if the device must avoid mRNA assays.
-  https://pmc.ncbi.nlm.nih.gov/articles/PMC6984724/
+- **van den Hoogen et al., 2018 — "Galectin-9 is an easy to measure
+  biomarker for the interferon signature in systemic lupus
+  erythematosus and antiphospholipid syndrome"**, *Annals of the
+  Rheumatic Diseases* 77(12):1810–1814 (PMID 30185417). Serum
+  Galectin-9 correlated with the IFN gene score at **r = 0.70**
+  (p < 0.001) and detected the IFN signature with **AUC 0.86**, vs
+  AUC 0.70 for anti-dsDNA, AUC 0.70 for C3 and AUC 0.78 for C4 in
+  the same cohort (n = 148). Anchors Gal-9 as a serum proxy for
+  type-I IFN activity, easier to measure than gene expression —
+  relevant if the home device must avoid mRNA assays. (PMC6984724,
+  *PLOS ONE* 2020 — previously cited under "van den Hoogen 2020" — is
+  in fact Matsuoka et al. 2020, a separate cohort reporting Gal-9
+  vs SLEDAI-2K r = 0.47 in n = 58 recent-onset SLE; corrected here
+  during Phase 1 audit.)
+  https://pubmed.ncbi.nlm.nih.gov/30185417/
 
 - **Weinstein et al., 2023 — "Complement as a Biomarker for Systemic
   Lupus Erythematosus"**, *Biomedicines* (review). Synthesises the
-  Toronto SACQ-SLE work of Steiman / Urowitz / Gladman: combined
-  progressive C3↓ + anti-dsDNA↑ reaches **specificity ≈ 97.8%** but
-  sensitivity is highly cutoff-dependent (~22–71%) for predicting
-  relapse — the canonical complement-based baseline a new panel must
-  beat. Primary SACQ source: Steiman et al., 2010, *J Rheumatol*
-  37(9):1822–7. https://pmc.ncbi.nlm.nih.gov/articles/PMC9953581/ ·
+  Japanese SACQ-SLE longitudinal work: combined progressive C3↓ +
+  anti-dsDNA↑ reaches **specificity 97.8%**, while progressive C4↓
+  *or* anti-dsDNA↑ reaches **sensitivity 71.0%** for relapse — the
+  canonical complement-based baseline a new panel must beat. The
+  97.8% / 71.0% pair is from **Miyawaki et al. 2018**, *Lupus*
+  (PMID 30309286), not Steiman et al. 2010 as the previous draft of
+  this LANDSCAPE attributed (Phase 1 audit correction). Steiman et
+  al. 2010 is a separate Toronto SACQ paper whose abstract reports
+  the *opposite* finding — that fluctuations in anti-dsDNA or
+  complement did NOT predict flare in their 56-patient SACQ subgroup
+  (median SACQ duration 158 weeks). Both Toronto and Japanese cohorts
+  must be quoted side-by-side, not collapsed.
+  https://pmc.ncbi.nlm.nih.gov/articles/PMC9953581/ ·
+  https://pubmed.ncbi.nlm.nih.gov/30309286/ ·
   https://pubmed.ncbi.nlm.nih.gov/20595281/
 
-- **Liu et al., 2024 — "Systemic immune-inflammation index (SII) as a
-  biomarker of disease activity in SLE"**, *Frontiers in Immunology*.
-  CBC-derived NLR/PLR/SII reach AUC ≈ 0.96 vs SELENA-SLEDAI severe
-  flare in retrospective single-center data — sets an unexpectedly
-  strong (but unreplicated) baseline using only routine hematology.
+- **Akdogan & Melikoglu, 2024 — "A potential biomarker of disease
+  activity in systemic lupus erythematosus, systemic immune-
+  inflammation index"**, *Northern Clinics of Istanbul*
+  (PMC11095327). Case-control (68 SLE / 69 controls) reporting
+  **SII AUC 0.930** at cutoff 681.3 (sens 77% / spec 76%) and
+  **r = 0.698** (p = 0.01) between SII and SLEDAI. Earlier drafts
+  of this LANDSCAPE attributed the same PMC ID to "Liu et al. 2024"
+  with NLR/SII AUC ≈ 0.96/0.963; that attribution was incorrect
+  (Phase 1 audit). The 0.96/0.963 figures may come from a separate
+  Liu-authored 2024 paper not yet located. The wider SII-in-SLE
+  literature reports AUC ≈ 0.7–0.85 vs SLEDAI activity, making the
+  Akdogan 0.930 figure a credible upper-end *single-cohort* baseline
+  rather than meta-analytic SOTA.
   https://pmc.ncbi.nlm.nih.gov/articles/PMC11095327/
 
 - **Stohl et al., 2004 — "Inverse association between circulating
@@ -138,13 +164,26 @@ disease-activity-informative and home-measurable).
   https://pmc.ncbi.nlm.nih.gov/articles/PMC7876312/
 
 - **Soliman & Mohan, 2017 — "Lupus nephritis biomarkers"**,
-  *Clinical Immunology*; and **Brunner et al., 2016 — international
-  validation of a urinary biomarker panel for active LN in
-  children**, *Annals of the Rheumatic Diseases*. Urinary MCP-1,
-  NGAL, VCAM-1, ALCAM and KIM-1 individually and as panels
-  outperform single-marker urinalysis for distinguishing active LN
-  from quiescent SLE; ALCAM is the most-developed-as-a-device
-  member of this family (Stanley 2022, see §1c).
+  *Clinical Immunology* (PMID 27498110); **Brunner et al., 2012 —
+  "Association of noninvasively measured renal protein biomarkers
+  with histologic features of lupus nephritis"**, *Arthritis &
+  Rheumatism* 64(8):2687–2697 (PMID 22328173, PMC3381849); and
+  **Smith et al., 2016 — "International validation of a urinary
+  biomarker panel for identification of active lupus nephritis in
+  children"**, *Pediatric Nephrology* (PMC5203828, senior author
+  Brunner). Two distinct urinary panels in the lupus-nephritis
+  literature: (a) Brunner 2012, n = 76 with kidney biopsy, panel
+  spans MCP-1, NGAL, ALCAM, KIM-1, VCAM-1, ceruloplasmin,
+  α1-acid-glycoprotein, transferrin, lipocalin-like prostaglandin-D
+  synthase — NGAL + creatinine-clearance + MCP-1 reaches **AUC 0.83**
+  for chronicity; (b) Smith 2016, the *combined* panel (AGP +
+  ceruloplasmin + LPGDS + transferrin) reaches **AUC 0.949** for
+  active LN in two international JSLE cohorts (n = 91). ALCAM is the
+  most-developed-as-a-device single member of the family
+  (Stanley 2022, see §1c). Earlier drafts of this LANDSCAPE
+  conflated these two papers under a single "Brunner 2016" citation
+  pointing to PMC5203828 — corrected during Phase 1 audit.
+  https://pmc.ncbi.nlm.nih.gov/articles/PMC3381849/ ·
   https://pmc.ncbi.nlm.nih.gov/articles/PMC5203828/
 
 ### 1c. Device / digital prior art for SLE
@@ -269,19 +308,25 @@ all three depending on framing.
   https://pubmed.ncbi.nlm.nih.gov/24757021/
 
 - **Progentec aiSLE DX Flare Risk Index** — 11-protein plasma panel
-  (BLyS/BAFF, IL-4, IL-5, IL-7, IL-17A, MCP1, MCP3, OPN, TNF-α, TNFR1,
-  TNFR2 — cytokines, chemokines, soluble receptors selected for
-  pre-flare alteration) reduced to a weighted score (range −30 to
-  +30) stratified into Low / Medium / High risk for flare in the next
-  12 weeks. Munroe et al. 2023, *Arthritis & Rheumatology* report
-  **maximum sensitivity 97%** and **maximum specificity 98%** —
+  (osteopontin/OPN, TNFRI, TNFRII, BLyS/BAFF, MCP-1, IFN-γ,
+  MIG/CXCL9, IL-6, IL-10, IL-17A, CRP — cytokines, chemokines,
+  soluble receptors selected for pre-flare alteration) reduced to a
+  weighted score stratified into Low / Medium / High risk for flare
+  in the next 12 weeks. Munroe et al. 2023, *Arthritis &
+  Rheumatology* report **AUC 0.755** (95% CI 0.660–0.849, p < 0.0001)
+  on n = 106 with 46 pre-flare and 53 pre-non-flare samples;
+  **maximum sensitivity 97%** at the −6.4 cutoff (NPV 94%) and
+  **maximum specificity 98%** at the +9.0 cutoff (PPV 88%) —
   importantly, these are operating points at *different* cutoffs of
-  the −30 to +30 score, not a co-achieved (97%, 98%) pair, and the
-  published odds ratio is ≈ 5.2 for a positive vs negative score.
-  Orderable through Mayo Clinic Laboratories. The published numbers
-  are Progentec-led and retrospective on a single discovery cohort —
-  they should be treated as the headline rather than independently
-  replicated SOTA.
+  the FRI score, not a co-achieved (97%, 98%) pair, and the
+  published odds ratio for a positive vs negative score is **≈ 5.0**.
+  The score range in the primary text is **−6.4 to +9.0** (Phase 1
+  audit correction; previous drafts of this LANDSCAPE quoted
+  −30 to +30, and the panel composition differed from the published
+  list — corrected here). Orderable through Mayo Clinic Laboratories.
+  The published numbers are Progentec-led and retrospective on a
+  single discovery cohort — they should be treated as the headline
+  rather than independently replicated SOTA.
   https://pmc.ncbi.nlm.nih.gov/articles/PMC10106527/ ·
   https://pubmed.ncbi.nlm.nih.gov/36245261/ ·
   https://www.progentec.com/aisle-dx-fri ·
@@ -332,19 +377,27 @@ device milestones should bind to the §3a / §3b / §3c values here
   re-extract from primary text before binding ROADMAP success
   criteria to them.]
   https://www.nature.com/articles/s41598-020-60563-9
-- Anti-dsDNA + C3/C4 progressive change for predicting flare:
-  combined progressive C3↓ + anti-dsDNA↑ → **specificity 97.8%**;
-  combined progressive C4↓ or anti-dsDNA↑ → **sensitivity 71.0%** for
-  relapse in SACQ-SLE. Source: complement biomarker review,
-  https://pmc.ncbi.nlm.nih.gov/articles/PMC9953581/
-- NLR / SII vs SELENA-SLEDAI severe flare: **AUC 0.96** (NLR), **AUC
-  0.963** (SII). Source: Liu et al. 2024,
-  https://pmc.ncbi.nlm.nih.gov/articles/PMC11095327/ — single-
-  center retrospective; treat as upper-bound baseline. The wider
-  SII-in-SLE literature typically reports AUC ≈ 0.7–0.85 vs SLEDAI
-  activity, so these 0.96/0.963 figures are an outlier headline; a
-  full-text re-read is warranted before any ROADMAP target binds to
-  them.
+- Anti-dsDNA + C3/C4 progressive change for predicting flare in
+  hypocomplementemic SACQ-SLE: combined progressive C3↓ +
+  anti-dsDNA↑ → **specificity 97.8%**; combined progressive C4↓ *or*
+  anti-dsDNA↑ → **sensitivity 71.0%**. Primary source: **Miyawaki
+  et al., 2018**, *Lupus* (PMID 30309286), reviewed by Weinstein
+  2023. Steiman 2010 (Toronto SACQ cohort) reports the *opposite*
+  finding (no flare-prediction from anti-dsDNA / complement
+  fluctuations); both must be cited side-by-side, not collapsed.
+  https://pubmed.ncbi.nlm.nih.gov/30309286/
+- SII vs SLEDAI: **AUC 0.930** at cutoff 681.3 (77% sens / 76% spec),
+  with SII–SLEDAI Pearson r = 0.698. Source: **Akdogan & Melikoglu
+  2024**, *N Clin Istanb* (PMC11095327; n = 68 SLE + 69 controls,
+  case-control). Earlier drafts of this LANDSCAPE attributed
+  PMC11095327 to "Liu et al. 2024" with NLR/SII AUC 0.96/0.963 —
+  the actual paper at that PMC ID is Akdogan & Melikoglu and reports
+  only the 0.930 figure (Phase 1 audit correction). The wider SII-
+  in-SLE literature reports AUC ≈ 0.7–0.85 vs SLEDAI activity (e.g.
+  AUC 0.708 in Zhang 2024 ref [76]), so the Akdogan 0.930 figure is
+  a credible upper-end *single-cohort* baseline rather than meta-
+  analytic SOTA. NLR-specific AUC against SELENA-SLEDAI severe flare
+  is not separately reported in the Akdogan cohort.
 - Anti-C1q (active vs inactive lupus nephritis): pooled **sensitivity
   0.74**, **specificity 0.77**, **AUC 0.84**. Source: Yin et al. 2012
   meta-analysis (n = 25 studies; 2,502 SLE / 1,317 LN).
@@ -547,11 +600,11 @@ these.
     "venue": "Cells"
   },
   {
-    "title": "Galectin-9 as a biomarker for disease activity in systemic lupus erythematosus",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6984724/",
+    "title": "Galectin-9 is an easy to measure biomarker for the interferon signature in systemic lupus erythematosus and antiphospholipid syndrome",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30185417/",
     "authors": "van den Hoogen et al.",
-    "year": 2020,
-    "venue": "PLOS ONE"
+    "year": 2018,
+    "venue": "Annals of the Rheumatic Diseases"
   },
   {
     "title": "Complement as a Biomarker for Systemic Lupus Erythematosus",
@@ -563,9 +616,9 @@ these.
   {
     "title": "A potential biomarker of disease activity in systemic lupus erythematosus, systemic immune-inflammation index",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11095327/",
-    "authors": "Liu et al.",
+    "authors": "Akdogan and Melikoglu",
     "year": 2024,
-    "venue": "Frontiers in Immunology"
+    "venue": "Northern Clinics of Istanbul"
   },
   {
     "title": "Tracking of Systemic Lupus Erythematosus (SLE) Longitudinally Using Biosensor and Patient-Reported Data: A Report on the Fully Decentralized Mobile Study to Measure and Predict Lupus Disease Activity Using Digital Signals—The OASIS Study",
@@ -654,9 +707,23 @@ these.
   {
     "title": "International validation of a urinary biomarker panel for identification of active lupus nephritis in children",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5203828/",
-    "authors": "Brunner et al.",
+    "authors": "Smith et al. (senior author Brunner)",
     "year": 2016,
-    "venue": "Annals of the Rheumatic Diseases"
+    "venue": "Pediatric Nephrology"
+  },
+  {
+    "title": "Association of noninvasively measured renal protein biomarkers with histologic features of lupus nephritis",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3381849/",
+    "authors": "Brunner et al.",
+    "year": 2012,
+    "venue": "Arthritis & Rheumatism"
+  },
+  {
+    "title": "Progressive reduction of serum complement levels: a risk factor for relapse in patients with hypocomplementemia in systemic lupus erythematosus",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30309286/",
+    "authors": "Miyawaki et al.",
+    "year": 2018,
+    "venue": "Lupus"
   },
   {
     "title": "Targeting BAFF and APRIL in systemic lupus erythematosus and other antibody-associated diseases",

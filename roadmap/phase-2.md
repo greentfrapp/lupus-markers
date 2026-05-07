@@ -28,7 +28,7 @@ phases 4–5 build a device for.
 
 ## Tasks
 
-- [ ] Task: Define the criterion set and weights in
+- [x] Task: Define the criterion set and weights in
       `src/score_markers.py`, at minimum: (a) effect-size strength
       vs SLEDAI / BILAG / flare (Spearman r or AUC, normalised to
       [0,1]); (b) replication count (number of independent cohorts
@@ -41,18 +41,18 @@ phases 4–5 build a device for.
       approved or trial-stage therapy — e.g. BAFF→belimumab,
       IFN→anifrolumab). Done when the script runs against a
       hand-crafted 5-row toy corpus and produces the expected order.
-- [ ] Task: Run the scorer on the phase-1 corpus, then write
+- [x] Task: Run the scorer on the phase-1 corpus, then write
       `notes/scoring_rationale.md` walking through the top-10. For
       each, name the dominant criterion and the weakest. Done when
       the rationale explains *why* anti-C1q (Yin 2012, AUC 0.84 for
       LN activity) ranks where it does relative to ALCAM (Stanley
       2022, AUC 0.93 for active LN vs healthy) given that ALCAM has
       the device precedent and anti-C1q does not.
-- [ ] Task: Run the leave-one-criterion-out sensitivity sweep and
+- [x] Task: Run the leave-one-criterion-out sensitivity sweep and
       append a small table to `notes/scoring_rationale.md` showing
       how the top-5 reorders under each ablation. Done when the
       table is present and any rank instabilities are called out.
-- [ ] Task: Emit `corpus/ranked_markers.csv` with columns:
+- [x] Task: Emit `corpus/ranked_markers.csv` with columns:
       `rank`, `marker`, `total_score`, plus one column per criterion.
       This is the input phase 5 consumes when matching analytes to
       device modalities.

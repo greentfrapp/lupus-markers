@@ -7,7 +7,7 @@ created: 2026-05-06
 # Future work
 
 The five-phase ROADMAP closes when the project has a ranked list of
-≥3 device-plus-panel proposals (or a ranked list of analytical gaps).
+≥5 device-plus-panel proposals (or a ranked list of analytical gaps).
 Everything below is out-of-scope for that deliverable but worth
 keeping on the radar for a follow-on phase.
 
@@ -35,6 +35,15 @@ keeping on the radar for a follow-on phase.
   cytometry and therefore not home-format. Microfluidic
   imaging-cytometry or bead-based capture from a finger-prick volume
   is a credible long-shot path to bringing this readout to the home.
+
+- **Phase 3.5: SLEDAI-correlation analysis on GSE49454.** The
+  Phase 3 in-silico audit closed on SLE-vs-healthy fold-change. The
+  natural next slice is Spearman r per gene vs the SLEDAI annotation
+  carried in the GSE49454 metadata (157 SLE samples, longitudinal),
+  which would directly anchor the LANDSCAPE §3a r-value claims (Lee
+  2019 CXCL10 r ≈ 0.29; Rodero 2020 IFNPS r ≈ 0.45 — currently
+  `[UNVERIFIED]`). Out of scope for Phase 3 because Phase 4 / 5
+  don't depend on it; in scope for the post-roadmap follow-on.
 
 - **Multi-modal fusion with passive digital signals.** A device-only
   programme will eventually be benchmarked against (and could be

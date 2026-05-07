@@ -36,14 +36,14 @@ modalities. Without it, downstream ranking is anecdotal.
 
 ## Tasks
 
-- [ ] Task: Define the corpus schema as a JSON Schema or pydantic
+- [x] Task: Define the corpus schema as a JSON Schema or pydantic
       model in `src/corpus_schema.py`, with the column set above and
       a controlled vocabulary for `class`, `sample_type`, and
       `effect_metric`. Validation passes when a sample of 5
       hand-written rows round-trip through the schema. This locks the
       structure before bulk extraction so phase 2 can rely on the
       column names.
-- [ ] Task: Extract one row per (marker, comparator) pair directly
+- [x] Task: Extract one row per (marker, comparator) pair directly
       named in LANDSCAPE §1b/§3a/§3b (Lee 2019 IP-10, Weinstein 2023
       complement, Liu 2024 SII/NLR, Yin 2012 anti-C1q, Petri 2013
       BLyS, Stohl 2004 APRIL, Stanley 2022 ALCAM, Brunner 2016
@@ -53,13 +53,13 @@ modalities. Without it, downstream ranking is anecdotal.
       LANDSCAPE quote without re-confirming the figure in the source.
       Done when the LANDSCAPE-derived rows fill the schema and pass
       validation.
-- [ ] Task: Extend the corpus by snowballing forward/backward from
+- [x] Task: Extend the corpus by snowballing forward/backward from
       Zhang 2024 scoping review (LANDSCAPE §1a) and Soliman & Mohan
       2017 (urinary). For every additional marker added, run
       WebSearch / WebFetch to confirm the cited number and URL before
       writing the row. Done when the corpus reaches ≥30 distinct
       markers and a spot-check of 10% of rows reproduces from URL.
-- [ ] Task: Emit a short `corpus/CORPUS_NOTES.md` summarising the
+- [x] Task: Emit a short `corpus/CORPUS_NOTES.md` summarising the
       corpus shape (counts by class and sample_type), known gaps,
       and every `[UNVERIFIED]` flag carried over from LANDSCAPE. This
       is the input phase 2 consumes.
@@ -92,9 +92,9 @@ modalities. Without it, downstream ranking is anecdotal.
   {
     "title": "A potential biomarker of disease activity in systemic lupus erythematosus, systemic immune-inflammation index",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11095327/",
-    "authors": "Liu et al.",
+    "authors": "Akdogan and Melikoglu",
     "year": 2024,
-    "venue": "Frontiers in Immunology"
+    "venue": "Northern Clinics of Istanbul"
   },
   {
     "title": "Diagnostic value of serum anti-C1q antibodies in patients with lupus nephritis: a meta-analysis",

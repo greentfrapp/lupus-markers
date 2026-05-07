@@ -30,7 +30,7 @@ LANDSCAPE).
 
 ## Tasks
 
-- [ ] Task: Pick at least two GEO SLE PBMC transcriptomic series
+- [x] Task: Pick at least two GEO SLE PBMC transcriptomic series
       from those LANDSCAPE §4a names (GSE39088, GSE49454) plus one
       more located via GEO query for terms `("systemic lupus
       erythematosus" OR "SLE") AND PBMC AND (microarray OR RNA-seq)`.
@@ -38,18 +38,18 @@ LANDSCAPE).
       SLEDAI annotation in the sample metadata. Done when chosen
       series are listed in `notes/insilico_validation.md` with
       sample counts and label availability.
-- [ ] Task: Build a download + normalisation pipeline at
+- [x] Task: Build a download + normalisation pipeline at
       `src/insilico/load_geo.py` (GEOparse for microarray, recount3
       or direct SRA-derived counts for RNA-seq), producing a
       consistent expression matrix per series. Done when the pipeline
       reproducibly emits matrices with SLE/control labels for all
       chosen series.
-- [ ] Task: Compute per-marker effect sizes (log2 fold-change SLE vs
+- [x] Task: Compute per-marker effect sizes (log2 fold-change SLE vs
       healthy, plus Spearman r vs SLEDAI where labelled) for the
       mRNA-mappable subset of the top-10 ranked markers. Compare to
       the LANDSCAPE / corpus values; populate the per-marker
       agreement table.
-- [ ] Task: If any literature claim fails the in-silico check
+- [x] Task: If any literature claim fails the in-silico check
       (opposite sign, or null in both series), open an item in
       `notes/scoring_rationale.md` describing the discrepancy and
       revise `corpus/ranked_markers.csv` accordingly. Done when
@@ -70,9 +70,9 @@ LANDSCAPE).
   {
     "title": "A potential biomarker of disease activity in systemic lupus erythematosus, systemic immune-inflammation index",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11095327/",
-    "authors": "Liu et al.",
+    "authors": "Akdogan and Melikoglu",
     "year": 2024,
-    "venue": "Frontiers in Immunology"
+    "venue": "Northern Clinics of Istanbul"
   },
   {
     "title": "Interferon-Inducible Protein 10 and Disease Activity in Systemic Lupus Erythematosus and Lupus Nephritis: A Systematic Review and Meta-Analysis",

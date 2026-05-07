@@ -30,18 +30,22 @@ The project succeeds when, end to end, it has produced:
 - A **structured catalog of ≥6 home-compatible transduction
   modalities** (LoD, sample type, multiplex capacity, time-to-result,
   cost), each anchored to a primary paper or product spec.
-- A **ranked list of ≥3 concrete device-plus-panel proposals** with
+- A **ranked list of ≥5 concrete device-plus-panel proposals** with
   explicit head-to-head comparison against the established
   precedents — Stanley 2022 urine-ALCAM lateral-flow (AUC 0.93 active
   LN vs healthy; 0.86 vs SLE without active LN), Exagen AVISE Lupus
   (sensitivity 80% / specificity 86% at the Putterman 2014 cutpoint),
-  Progentec aiSLE FRI (Munroe 2023, 11-protein panel, OR ≈ 5.2; max
-  sensitivity 97% and max specificity 98% at different cutoffs of the
-  −30 to +30 score), and OASIS digital (Jupe 2023, ROC 0.74 non-flare
-  / 0.67 flare under 10-fold CV). If fewer than three pairs clear the
+  Progentec aiSLE FRI (Munroe 2023, 11-protein panel, AUC 0.755,
+  OR ≈ 5.0; max sensitivity 97% at the −6.4 cutoff and max
+  specificity 98% at the +9.0 cutoff of the −6.4 to +9.0 score),
+  and OASIS digital (Jupe 2023, ROC 0.74 non-flare
+  / 0.67 flare under 10-fold CV). If fewer than five pairs clear the
   analytical envelope, the deliverable instead names the assay gap
   blocking each top-ranked analyte and proposes the development step
   needed to close it.
+
+Each of the items above should be presented in a corresponding well-
+formatted markdown file in the deliverables/ folder.
 
 ## Approach
 

@@ -13,7 +13,7 @@ device.
 
 ## Success criteria
 
-- ≥3 distinct device-plus-panel proposals at `notes/proposals.md`,
+- ≥5 distinct device-plus-panel proposals at `notes/proposals.md`,
   each with: (a) panel composition and rationale; (b) chosen
   modality and rationale; (c) projected analytical envelope vs the
   LANDSCAPE §3c targets (CRP < 1 mg/L resolution, IL-6 LoD ≤ 5 pg/mL,
@@ -21,8 +21,9 @@ device.
   expected discrimination vs the §3b precedents — Stanley 2022 ALCAM
   lateral-flow (AUC 0.93 active LN vs healthy, AUC 0.86 active LN vs
   SLE without active LN), Exagen AVISE Lupus (sens 80% / spec 86% at
-  Putterman 2014 cutpoint), Progentec aiSLE FRI (max sens 97% / max
-  spec 98% at *different* cutoffs of the −30 to +30 score, OR ≈ 5.2),
+  Putterman 2014 cutpoint), Progentec aiSLE FRI (AUC 0.755; max sens
+  97% at the −6.4 cutoff and max spec 98% at the +9.0 cutoff of the
+  −6.4 to +9.0 score; OR ≈ 5.0),
   OASIS digital classifier (class-wise ROC 0.74 / 0.67 under 10-fold
   CV).
 - Each proposal explicitly addresses orthogonality to standard-of-care
@@ -48,13 +49,13 @@ device.
       quiescent SLE (LANDSCAPE §3c)? Mark each pair `meets-target`,
       `marginal`, or `fails-target`. Done when every row is scored.
 - [ ] Task: For the surviving `meets-target` and `marginal` pairs,
-      cluster into ≥3 distinct *proposals* (e.g. urine ALCAM+MCP-1
+      cluster into ≥5 distinct *proposals* (e.g. urine ALCAM+MCP-1
       lateral-flow extending Stanley 2022; sweat-patch CXCL10
       adapting Tu 2023; multiplex capillary-blood electrochemical
       panel covering BAFF + complement + anti-dsDNA). For each,
       write a one-page proposal in `notes/proposals.md` with the
       benchmark comparison block to LANDSCAPE §3b precedents. Done
-      when ≥3 proposals are written and each has explicit benchmark
+      when ≥5 proposals are written and each has explicit benchmark
       numbers, not hand-waving.
 - [ ] Task: Rank the proposals using a stated composite score
       (analytical feasibility, projected discrimination vs SOC,
